@@ -1,7 +1,7 @@
-Geometry has some awesome plugins, which you can contribute to by
+Geometry has some awesome plugins, we invite you to contribute by
 
 * [Creating an issue](https://github.com/frmendes/geometry/issues/new) with your plugin ideas
-* Making a new plugin by [following the plugin docs](https://github.com/frmendes/geometry/blob/master/plugins/README.md)
+* Making a new plugin with [the plugin docs](https://github.com/frmendes/geometry/blob/master/plugins/README.md)
 * [Adding your plugin](https://github.com/frmendes/geometry/wiki/Plugins/_edit) to this list
 * [Sending a pull request](https://github.com/frmendes/geometry/compare) to include your plugin in the main repos
 
