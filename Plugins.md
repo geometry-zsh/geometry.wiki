@@ -1,4 +1,4 @@
-Geometry has some awesome plugins, we invite you to contribute by
+[geometry](https://github.com/frmendes/geometry/) has some awesome plugins, we invite you to contribute by
 
 * [Creating an issue](https://github.com/frmendes/geometry/issues/new) with your plugin ideas
 * Making a new plugin with [the plugin docs](https://github.com/frmendes/geometry/blob/master/plugins/README.md)
