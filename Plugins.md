@@ -13,9 +13,7 @@
 
 ### [pretty-git](https://github.com/desyncr/geometry-pretty-git)
 
-clean git repo? (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
-
-dirty git repo? (ノಠ益ಠ)ノ彡┻━┻
+![pretty-git](https://github.com/desyncr/geometry-pretty-git/raw/master/screenshot.png)
 
 ### [hydrate](https://github.com/jedahan/geometry-hydrate)
 
