@@ -1,8 +1,8 @@
 # Topics
 
-1. coordinating releases
+## 1. Coordinating Releases
 
-2. testing and stability
+## 2. Testing and Stability
 
 - `master` should be considered a work-in-progress
 - Bugs/issues on `master` should be fixed right away and might not need review
@@ -10,4 +10,4 @@
   - Merged back to master when deemed stable/review OK
 - Releases from `master` when deemed stable
 
-3. release schedule
+## 3. release schedule
