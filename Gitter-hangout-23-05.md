@@ -32,3 +32,8 @@
 ### Trello
 
 We are using Trello for project coordination: https://trello.com/b/GfM4e6Ro/geometry
+
+
+### Logo
+
+geometry needs a logo. Everybody is welcome to create one and ask for feedback.
