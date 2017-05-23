@@ -1,0 +1,1 @@
+Moved [here](https://github.com/fribmendes/geometry/wiki/Gitter-hangout-2017-05-23).
