@@ -28,3 +28,7 @@
 - we should add info to the wiki on editing the plugin page
 - we should make an index of gitter hangouts and invite users to join
 - we should link to other pages on the wiki home
+
+### Trello
+
+We are using Trello for project coordination: https://trello.com/b/GfM4e6Ro/geometry
