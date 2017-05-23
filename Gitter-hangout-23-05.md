@@ -2,6 +2,11 @@
 
 ## 1. Coordinating Releases
 
+- First announcement should show end-to-end geometry features
+- Adapt the release announcement to the target network (twitter, reddit, etc)
+  - Announce on related networks r/zsh , r/programming, r/unixporn, r/linux
+- Create asciinema / gif / screenshot showing highlighted features
+
 ## 2. Testing and Stability
 
 - `master` should be considered a work-in-progress
@@ -13,6 +18,7 @@
 
 ## 3. Release schedule
 
+--
 
 ## Other
 
