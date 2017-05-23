@@ -1,3 +1,3 @@
-We occasionally do Gitter hangouts to talk about the project and its future. Everyone is welcome to join in! We'd love to have your company ❤️ .
+We occasionally do [Gitter](https://gitter.im) hangouts to talk about the project and its future. Everyone is welcome to join in! We'd love to have your company ❤️ .
 
 * [2017/05/23](https://github.com/fribmendes/geometry/wiki/Gitter-hangout-23-05)
