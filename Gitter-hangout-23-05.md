@@ -10,7 +10,7 @@
   - Merged back to master when deemed stable/review OK
 - Releases from `master` when deemed stable
 
-## 3. release schedule
+## 3. Release schedule
 
 
 ## Other
