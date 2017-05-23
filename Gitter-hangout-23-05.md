@@ -9,6 +9,7 @@
 - New features should be done in a feature branch (`feature/a-b-c`)
   - Merged back to master when deemed stable/review OK
 - Releases from `master` when deemed stable
+- Consider doing automated testing (Unit/functional/integration? How to test plugins? What about third-party?)
 
 ## 3. Release schedule
 
