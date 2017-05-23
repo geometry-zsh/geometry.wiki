@@ -11,3 +11,13 @@
 - Releases from `master` when deemed stable
 
 ## 3. release schedule
+
+
+## Other
+
+### Wiki
+
+@fribmendes Some random thoughts on the wiki:
+- we should add info to the wiki on editing the plugin page
+- we should make an index of gitter hangouts and invite users to join
+- we should link to other pages on the wiki home
