@@ -5,6 +5,44 @@
 * [Adding your plugin](https://github.com/frmendes/geometry/wiki/Plugins/_edit) to this list
 * [Sending a pull request](https://github.com/frmendes/geometry/compare) to include your plugin in the main repos
 
+## Installing
+
+Installation instructions for custom plugins is as follows, unless specified in their respective `README.md`s:
+
+### Manual
+
+- Clone custom plugin
+
+      git clone <custom plugin repository>
+
+- Source plugin
+
+      # source /path/to/geometry/geometry.zsh # Remember to source geometry first
+      source /path/to/custom-plugin-clone/plugin.zsh
+
+### Using oh-my-zsh
+
+Once geometry theme is installed with oh-my-zsh (see [install instructions](https://github.com/fribmendes/geometry#install-using-oh-my-zsh)).
+
+You'll only need to source the plugin:
+
+    source /path/to/custom-plugin-clone/plugin.zsh
+
+
+### Plugin manager
+
+It may very depending on each plugin manager but same as with Manual install the plugin must be loaded _after_ geometry.
+
+#### Install using antigen
+
+     antigen theme fribmendes/geometry
+     antigen bundle geometry-custom/plugin
+
+#### Install using zplug
+
+     zplug "fribmendes/geometry"
+     zplug "custom-geometry/plugin"
+
 ## Plugins
 
 ### [dir-info-prompt](https://github.com/desyncr/geometry-dir-info-prompt)
