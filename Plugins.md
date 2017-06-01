@@ -41,7 +41,7 @@ It may very depending on each plugin manager but same as with Manual install the
 #### Install using zplug
 
      zplug "fribmendes/geometry"
-     zplug "custom-geometry/plugin"
+     zplug "geometry-custom/plugin"
 
 ## Plugins
 
