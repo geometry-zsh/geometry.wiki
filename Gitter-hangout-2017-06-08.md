@@ -15,4 +15,4 @@
 
 - Due date for gif-related issues:
     - 7th July
-    - Task owner: @jedahan
+    - Task owner: [@jedahan](https://github.com/jedahan)
