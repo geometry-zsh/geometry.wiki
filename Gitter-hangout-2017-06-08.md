@@ -7,6 +7,8 @@
     - git prompts, hostname colouring, merge conflict, exit status, execution time
     - show customization (env variables (ei, GEOMETRY_SYMBOL_ROOT, etc)) 
 
+- Use shared configuration (fonts, colors)
+
 - Primary on reddit, twitter
     - Use announcement + vid on reddit
     - Use vid + link on twitter
