@@ -4,7 +4,7 @@
 
 - Follow up from: [last hangout](https://github.com/fribmendes/geometry/wiki/Gitter-hangout-2017-05-23#1-coordinating-releases)
 - Create asciinema with main features (each a single screencast (~5s), then joined)
-    - git prompts, hostname colouring, merge conflict, exit status, time
+    - git prompts, hostname colouring, merge conflict, exit status, execution time
     - show customization (env variables (ei, GEOMETRY_SYMBOL_ROOT, etc)) 
 
 - Primary on reddit, twitter
