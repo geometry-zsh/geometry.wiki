@@ -16,3 +16,8 @@
 - Due date for gif-related issues:
     - 7th July
     - Task owner: [@jedahan](https://github.com/jedahan)
+
+
+## Other
+
+- Next hangout topic: Consider moving geometry to an Org (review implicancies)
