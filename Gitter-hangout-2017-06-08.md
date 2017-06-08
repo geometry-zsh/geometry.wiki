@@ -12,3 +12,6 @@
 - Primary on reddit, twitter
     - Use announcement + vid on reddit
     - Use vid + link on twitter
+
+- Due date for gif-related issues:
+    - 7th July
