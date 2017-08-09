@@ -24,7 +24,7 @@
 
   - git conflicts are not that intuitive. I’d like to optionally show the type of changes as well, instead of just tagging as dirty
 
-  - We should revise performance
+  - We should revise performance when loading and on large repos
 
   - Left-prompt customization. Left-prompt should be as flexible as right-prompt (plugins, env vars, etc)
 
