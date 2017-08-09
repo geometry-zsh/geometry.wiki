@@ -8,7 +8,7 @@
 
     - Pending screencast: customization (owner: @desyncr)
 
-    - Custom themes (customization examples) on the wiki (screenshots, etc), owner: @desyncr
+    - Custom themes repository (customization examples) (screenshots, etc), owner: @desyncr
 
     - README: Add screenshots from customization examples, prompt users to contribute their own, owner: @desyncr
 
