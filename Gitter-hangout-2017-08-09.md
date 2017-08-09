@@ -6,7 +6,7 @@
 
     - Logo: owner @fribmendes
 
-  - Pending screencast: customization (owner: @desyncr)
+    - Pending screencast: customization (owner: @desyncr)
 
   - Github Org transfer: owner @fribmendes
 
