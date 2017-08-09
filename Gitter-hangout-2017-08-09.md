@@ -20,6 +20,12 @@
 
 ## 2. Issue review
 
+  - ruby version had some issues with rbenv (can’t even remember if it’s implemented, I tackled it months ago), 
+
+  - git conflicts are not that intuitive. I’d like to optionally show the type of changes as well, instead of just tagging as dirty
+
+  - We should revise performance
+
 ## Other
 
 - Github page
