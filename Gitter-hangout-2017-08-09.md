@@ -10,9 +10,12 @@
 
     - Custom themes (customization examples) on the wiki (screenshots, etc), owner: @desyncr
 
+    - README: Add screenshots from customization examples, prompt users to contribute their own, owner: @desyncr
+
   - Github Org transfer: owner @fribmendes
 
     - Update install instructions: owner @fribmendes
+
 
 
 ## 2. Issue review
