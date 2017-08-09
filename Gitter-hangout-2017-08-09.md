@@ -4,11 +4,13 @@
 
   - Announcement: Release with current work (screencasts, logo)
 
+    - Logo: owner @fribmendes
+
   - Pending screencast: customization (owner: @desyncr)
 
   - Github Org transfer: owner @fribmendes
 
-    - Update install instructions
+    - Update install instructions: owner @fribmendes
 
 ## 2. Issue review
 
