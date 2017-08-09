@@ -6,6 +6,10 @@
 
   - Pending screencast: customization (owner: @desyncr)
 
+  - Github Org transfer: owner @fribmendes
+
+    - Update install instructions
+
 ## 2. Issue review
 
 ## Other
