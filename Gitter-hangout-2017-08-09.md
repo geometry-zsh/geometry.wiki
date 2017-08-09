@@ -26,6 +26,8 @@
 
   - We should revise performance
 
+  - Left-prompt customization. Left-prompt should be as flexible as right-prompt (plugins, env vars, etc)
+
 ## Other
 
 - Github page
