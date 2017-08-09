@@ -8,9 +8,12 @@
 
     - Pending screencast: customization (owner: @desyncr)
 
+    - Custom themes (customization examples) on the wiki (screenshots, etc), owner: @desyncr
+
   - Github Org transfer: owner @fribmendes
 
     - Update install instructions: owner @fribmendes
+
 
 ## 2. Issue review
 
