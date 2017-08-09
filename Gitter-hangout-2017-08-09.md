@@ -30,3 +30,9 @@
 
 - Github page
   - I was thinking of something like a dark background and have each line be a prompt or something like that. And then install instructions (basically the README’s content)
+
+- Contrib repo
+  - Evaluate a structure for user created custom plugins repository (contrib)
+
+- Known theme emulation
+  - Geometry should be flexible enough to emulate known themes
