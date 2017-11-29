@@ -21,8 +21,11 @@ Attendants: fribmendes, jedahan, desyncr
 - Add a section on the README mentioning it
 - Create some examples (as .zsh) to check out (wiki)
 - Consider leaving suffices, prefixes, spaces etc configuration up to the themes
+- Take a look at what is needed in terms of customizations and remove anything that is nitpicky
 
 ## Project complexity
 
 - Less is more, keep it simple
 - Consider apply and follow a naming convention (variable names, functions etc)
+- Start reducing the complexity and the amount of variables we have to take into account when updating the project
+
