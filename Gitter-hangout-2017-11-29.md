@@ -27,5 +27,5 @@ Attendants: fribmendes, jedahan, desyncr
 
 - Less is more, keep it simple
 - Consider apply and follow a naming convention (variable names, functions etc)
-- Start reducing the complexity and the amount of variables we have to take into account when updating the project
+- Start reducing the complexity and the amount of variables we have to take into account when updating the project (re spaces, prefixes, suffices)
 
