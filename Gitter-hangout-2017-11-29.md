@@ -12,6 +12,6 @@ Attendants: fribmendes, jedahan, desyncr
 
 ## Marketing
 
-- Move on with a single gif (@jedahan), add it to the README
-- Publish it on related subreddits: r/zsh, r/commandline, r/unixporn
-- Tweet it
+- Move on with a single gif (@jedahan), add it to the README (@desyncr)
+- Publish it on related subreddits: r/zsh, r/commandline, r/unixporn (all)
+- Tweet it (all)
