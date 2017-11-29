@@ -31,4 +31,4 @@ Attendants: fribmendes, jedahan, desyncr
 
 ## Issue review
 
-- https://github.com/frmendes/geometry/issues/187: 
+- https://github.com/frmendes/geometry/issues/187: local is colorhash of hostname, remote is SSH_CLIENT defined, root overrides all
