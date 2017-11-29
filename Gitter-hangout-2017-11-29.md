@@ -21,7 +21,7 @@ Attendants: fribmendes, jedahan, desyncr
 - Add a section on the README mentioning it
 - Create some examples (as .zsh) to check out (wiki)
 - Consider leaving suffices, prefixes, spaces etc configuration up to the themes
-- Take a look at what is needed in terms of customizations and remove anything that is nitpicky
+- Take a look at what is needed in terms of customizations and remove anything that is nitpicky (spaces, suffix, prefix)
 
 ## Project complexity
 
