@@ -29,3 +29,6 @@ Attendants: fribmendes, jedahan, desyncr
 - Consider apply and follow a naming convention (variable names, functions etc)
 - Start reducing the complexity and the amount of variables we have to take into account when updating the project (re spaces, prefixes, suffices)
 
+## Issue review
+
+- https://github.com/frmendes/geometry/issues/187: 
