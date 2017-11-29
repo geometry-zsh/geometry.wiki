@@ -15,3 +15,8 @@ Attendants: fribmendes, jedahan, desyncr
 - Move on with a single gif (@jedahan), add it to the README (@desyncr)
 - Publish it on related subreddits: r/zsh, r/commandline, r/unixporn (all)
 - Tweet it (all)
+
+## Subtheming (as marketing)
+
+- Add a section on the README mentioning it
+- Create some examples (as .zsh) to check out (wiki)
