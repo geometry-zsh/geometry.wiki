@@ -20,3 +20,8 @@ Attendants: fribmendes, jedahan, desyncr
 
 - Add a section on the README mentioning it
 - Create some examples (as .zsh) to check out (wiki)
+
+## Project complexity
+
+- Less is more, keep it simple
+- Consider apply and follow a naming convention (variable names, functions etc)
