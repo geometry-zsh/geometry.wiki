@@ -20,6 +20,7 @@ Attendants: fribmendes, jedahan, desyncr
 
 - Add a section on the README mentioning it
 - Create some examples (as .zsh) to check out (wiki)
+- Consider leaving suffices, prefixes, spaces etc configuration up to the themes
 
 ## Project complexity
 
