@@ -22,7 +22,7 @@ Installation instructions for custom plugins is as follows, unless specified in 
 
 ### Using oh-my-zsh
 
-Once geometry theme is installed with oh-my-zsh (see [install instructions](https://github.com/fribmendes/geometry#install-using-oh-my-zsh)).
+Once geometry theme is installed with oh-my-zsh (see [install instructions](https://github.com/geometry-zsh/geometry#install-using-oh-my-zsh)).
 
 You'll only need to source the plugin:
 
@@ -35,12 +35,12 @@ It may very depending on each plugin manager but same as with Manual install the
 
 #### Install using antigen
 
-     antigen theme fribmendes/geometry
+     antigen theme geometry-zsh/geometry
      antigen bundle geometry-custom/plugin
 
 #### Install using zplug
 
-     zplug "fribmendes/geometry"
+     zplug "geometry-zsh/geometry"
      zplug "geometry-custom/plugin"
 
 ## Plugins
