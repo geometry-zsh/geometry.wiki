@@ -56,3 +56,7 @@ It may very depending on each plugin manager but same as with Manual install the
 ### [hydrate](https://github.com/jedahan/geometry-hydrate)
 
 ![hydrate screenshot](https://raw.githubusercontent.com/jedahan/geometry-hydrate/master/hydrate.png)
+
+### [HostInfo](https://github.com/Fuzen-py/GeometryHostInfo)
+
+![screen shot 2018-01-08 at 12 44 21 pm](https://user-images.githubusercontent.com/1857707/34678417-d98343ec-f471-11e7-8e4d-4535f34f43ab.png)
