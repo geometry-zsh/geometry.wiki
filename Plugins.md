@@ -60,3 +60,7 @@ It may very depending on each plugin manager but same as with Manual install the
 ### [host_info](https://github.com/Fuzen-py/GeometryHostInfo)
 
 ![screen shot 2018-01-08 at 12 44 21 pm](https://user-images.githubusercontent.com/1857707/34678417-d98343ec-f471-11e7-8e4d-4535f34f43ab.png)
+
+### [datetime](https://github.com/desyncr/geometry-datetime)
+
+![](https://raw.githubusercontent.com/desyncr/geometry-datetime/master/screenshot.png)
