@@ -6,4 +6,4 @@ We are always looking for [feedback](https://github.com/fribmendes/geometry/issu
 
 Check out our [chat history](wiki/gitter-hangouts)
 
-Share your [prompts]!(wiki/prompts)
+Share your [prompts](wiki/prompts)!
