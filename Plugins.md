@@ -64,3 +64,11 @@ It may very depending on each plugin manager but same as with Manual install the
 ### [datetime](https://github.com/desyncr/geometry-datetime)
 
 ![](https://raw.githubusercontent.com/desyncr/geometry-datetime/master/screenshot.png)
+
+### [npm-package-version](https://github.com/drager/geometry-npm-package-version)
+
+![npm-package-version screenshot](https://user-images.githubusercontent.com/1957563/46541451-57f6d080-c8bc-11e8-98fc-a1587e966d3a.png)
+
+### [rust-version](https://github.com/drager/geometry-rust-version)
+
+![rust-version screenshot](https://user-images.githubusercontent.com/1957563/46542221-2ed73f80-c8be-11e8-9c49-3bbc57b0ec73.png)
